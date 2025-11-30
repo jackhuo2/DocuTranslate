@@ -1,0 +1,5 @@
+{
+  "name": "DocuTranslate AI",
+  "description": "A powerful OCR and translation tool. Upload any document (Image or PDF) to extract text and instantly translate it into Chinese using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
